@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-bench/
+test-results/
+playwright-report/
+.env*
+*.log
+*.tsbuildinfo
+.vite/
+.sites-runtime/
+.openai/
+dist-worker/
+.dev.vars*
+.wrangler/
+*.tgz
+*.pem
+*.key

@@ -1,0 +1,99 @@
+{
+  "browser": "159.0.8154.59",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "median": [
+    {
+      "mode": "일반",
+      "ms": 312.1
+    },
+    {
+      "mode": "가상화",
+      "ms": 30.9
+    }
+  ],
+  "records": [
+    {
+      "mode": "일반",
+      "n": 1,
+      "ms": 313.7,
+      "dom": 10000,
+      "missing": 0,
+      "duplicates": 0
+    },
+    {
+      "mode": "가상화",
+      "n": 1,
+      "ms": 30.9,
+      "dom": 15,
+      "missing": 0,
+      "duplicates": 0
+    },
+    {
+      "mode": "가상화",
+      "n": 2,
+      "ms": 29.7,
+      "dom": 15,
+      "missing": 0,
+      "duplicates": 0
+    },
+    {
+      "mode": "일반",
+      "n": 2,
+      "ms": 337.1,
+      "dom": 10000,
+      "missing": 0,
+      "duplicates": 0
+    },
+    {
+      "mode": "일반",
+      "n": 3,
+      "ms": 290.7,
+      "dom": 10000,
+      "missing": 0,
+      "duplicates": 0
+    },
+    {
+      "mode": "가상화",
+      "n": 3,
+      "ms": 30.9,
+      "dom": 15,
+      "missing": 0,
+      "duplicates": 0
+    },
+    {
+      "mode": "가상화",
+      "n": 4,
+      "ms": 31.1,
+      "dom": 15,
+      "missing": 0,
+      "duplicates": 0
+    },
+    {
+      "mode": "일반",
+      "n": 4,
+      "ms": 294.4,
+      "dom": 10000,
+      "missing": 0,
+      "duplicates": 0
+    },
+    {
+      "mode": "일반",
+      "n": 5,
+      "ms": 312.1,
+      "dom": 10000,
+      "missing": 0,
+      "duplicates": 0
+    },
+    {
+      "mode": "가상화",
+      "n": 5,
+      "ms": 31.2,
+      "dom": 15,
+      "missing": 0,
+      "duplicates": 0
+    }
+  ]
+}
