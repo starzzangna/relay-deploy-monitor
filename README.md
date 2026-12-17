@@ -2,6 +2,8 @@
 
 [공개 데모](https://relay-deploy-monitor.starzzangna.chatgpt.site/) · [포트폴리오 상세](https://portfolio-haseon.vercel.app/projects/relay) · [GitHub 저장소](https://github.com/starzzangna/relay-deploy-monitor)
 
+**기술 글** · [배포 로그가 1, 2, 4 순서로 왔다면 어디서부터 다시 받아야 할까?](https://starzzangna.github.io/starzzangna/relay/)
+
 배포 로그가 멈췄을 때 작업이 실패했는지, 새 로그가 도착하지 않는지 어떻게 구분할 수 있을까요? Relay는 **배포 결과**와 **로그 수신 상태**를 따로 보여 줍니다. 실시간 연결이 끊기면 마지막으로 연속 수신한 순번 다음부터 로그를 조회하고, 복구 과정에서 같은 로그를 여러 번 받아도 한 번만 표시합니다.
 
 실시간 통신 장애를 직접 재현하고 복구 과정을 검증하기 위해 만든 개인 프로젝트입니다. 모의 서버가 배포 작업과 로그를 생성하며, 브라우저는 HTTP와 서버 전송 이벤트(SSE)로 서버와 통신합니다. 실제 배포 권한이나 외부 CI/CD 계정 없이 이용하실 수 있습니다.
